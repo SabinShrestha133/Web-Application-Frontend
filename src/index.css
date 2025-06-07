@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@plugin "daisyui"{
+   themes: light --default, dark --prefersdark, business --default, corporate --default, retro --default, cyberpunk --default, synthwave --default, winter --default, garden --default, forest --default, aqua --default, lo-fi --default, fantasy --default, luxury --default, dracula --default;
+}
