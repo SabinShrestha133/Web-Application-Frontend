@@ -1,25 +1,21 @@
-import './App.css'
-import Login from './components/Login'
-import Navbar from './components/Navbar'
-import Register from './components/Register'
-import Homepage from './components/Homepage'
-import Breadcrumb from './components/Breadcrumb'
-import Footer from './components/Footer'
+import Navbar from './components/Navbar';
+import Footer from './components/Footer';
+import UserRoute from './Route/UserRoutes';
+import { UserProvider } from './context/UserContext';
+
+import WorkerRoute from './Route/WorkerRoutes';
+// import AdminRoute from './Route/AdminRoute';
 
 function App() {
-
-
   return (
-    <>
-    <Navbar/>
-    <Breadcrumb/>
-      {/* <Login/> */}
-      {/* <Register /> */}
-      <Homepage/>
-      {/* <Appointment /> */}
-      <Footer />
-    </>
-  )
+    <UserProvider>
+      <Navbar />
+      <UserRoute />
+      <WorkerRoute />
+      {/* <AdminRoute /> */}
+      {/* <Footer /> */}
+    </UserProvider>
+  );
 }
 
-export default App
+export default App;
